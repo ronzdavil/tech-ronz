@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My AI Chatbot</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background: #f9f9f9;
+    }
+    .chatbot-container {
+      width: 100%;
+      max-width: 1200px; /* Keeps it nice on big screens */
+      height: 100vh;
+      max-height: 900px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      border-radius: 12px;
+      overflow: hidden;
+      background: #fff;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* Mobile friendly */
+    @media (max-width: 768px) {
+      .chatbot-container {
+        width: 100%;
+        height: 100vh; /* Full screen on mobile */
+        max-height: none;
+        border-radius: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="chatbot-container">
+    <iframe
+      src="https://app.thinkstack.ai/bot/index.html?chatbot_id=68dd056c0216a101087b474b&type=inline">
+    </iframe>
+  </div>
+</body>
+</html>
